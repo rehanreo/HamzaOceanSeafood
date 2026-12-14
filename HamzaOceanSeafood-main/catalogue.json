@@ -1,0 +1,265 @@
+{
+ "business": {
+  "whatsapp": "923710359521",
+  "email": "hamzaseafood07@gmail.com",
+  "analyticsId": "G-JGS17XB776",
+  "metaPixelId": "YOUR_META_PIXEL_ID",
+  "secondaryWhatsapp": "923350213648",
+  "bulkMinimumKg": 20
+ },
+ "products": [
+  {
+   "id": "red-snapper",
+   "name": "Red Snapper",
+   "local": "Heera",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Firm, white-fleshed fish that suits whole roasting, grilling and frying.",
+   "image": "red-snapper.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "kanarcha",
+   "name": "Lane Snapper",
+   "local": "Kanarcha",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Pink-skinned snapper, supplied whole or prepared to your cut.",
+   "image": "kanarcha.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "king-fish",
+   "name": "King Mackerel (King Fish)",
+   "local": "Surmai",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Popular steak fish for pan-frying, grilling and curry. Also searched as Surmai or king fish.",
+   "image": "king-fish.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "white-pomfret",
+   "name": "White Pomfret",
+   "local": "Safed Paplet",
+   "category": "Fish",
+   "cuts": "whole",
+   "description": "Flat, silver pomfret for whole frying or roasting. Sizes vary with the catch.",
+   "image": "white-pomfret.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "black-pomfret",
+   "name": "Black Pomfret",
+   "local": "Kala Paplet",
+   "category": "Fish",
+   "cuts": "whole",
+   "description": "Darker pomfret that holds up well to masala fry and grilling.",
+   "image": "black-pomfret.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "tuna",
+   "name": "Tuna",
+   "local": "Dawan",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Deep red tuna cut into steaks or portions for grilling and curry.",
+   "image": "tuna.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "indian-salmon",
+   "name": "Indian Salmon",
+   "local": "Rawas",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Indian threadfin, commonly cut into steaks or boneless portions.",
+   "image": "indian-salmon.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "grouper",
+   "name": "Grouper",
+   "local": "Giser",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Meaty fish sold whole, as steaks or as boneless fillets.",
+   "image": "grouper.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "dothar",
+   "name": "Javelin Grunter",
+   "local": "Dothar",
+   "category": "Fish",
+   "cuts": "whole",
+   "description": "Whole fish for frying and curry. Ask us about current sizes.",
+   "image": "dothar.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "mullet",
+   "name": "Mullet",
+   "local": "Mulla",
+   "category": "Fish",
+   "cuts": "whole",
+   "description": "Whole mullet for frying and home-style cooking.",
+   "image": "mullet.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "dandia",
+   "name": "Sea Bream",
+   "local": "Dandia",
+   "category": "Fish",
+   "cuts": "whole",
+   "description": "Whole sea bream for frying, baking or grilling.",
+   "image": "dandia.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "saram",
+   "name": "Queen Fish",
+   "local": "Saram",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Yellow-finned fish for steaks, grilling and curry.",
+   "image": "saram.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "black-barracuda",
+   "name": "Black Barracuda",
+   "local": "Kala Kund",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Long, firm-fleshed fish, usually cut into steaks. Ask about size grades.",
+   "image": "black-barracuda.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "white-barracuda",
+   "name": "White Barracuda",
+   "local": "Safed Kund",
+   "category": "Fish",
+   "cuts": "large",
+   "description": "Barracuda for steaks and curry cuts. Ask about size grades.",
+   "image": "white-barracuda.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "indian-mackerel",
+   "name": "Indian Mackerel",
+   "local": "Bangra",
+   "category": "Small fish",
+   "cuts": "whole",
+   "description": "Slim, silver mackerel suited to whole frying and grilling.",
+   "image": "indian-mackerel.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "sardines",
+   "name": "Sardines",
+   "local": "Luar",
+   "category": "Small fish",
+   "cuts": "whole",
+   "description": "Small oily fish for grilling or masala fry.",
+   "image": "sardines.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "tiger-prawns",
+   "name": "Tiger Prawns",
+   "local": "Jumbo Jheenga",
+   "category": "Prawns",
+   "cuts": "prawns",
+   "description": "Large striped prawns for grilling and platters, whole or peeled.",
+   "image": "tiger-prawns.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "medium-prawns",
+   "name": "Medium Prawns",
+   "local": "Jeera Jheenga",
+   "category": "Prawns",
+   "cuts": "prawns",
+   "description": "All-round prawns for curries, biryani and stir-fries, whole or peeled.",
+   "image": "medium-prawns.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "squid",
+   "name": "Squid",
+   "local": "",
+   "category": "Other seafood",
+   "cuts": "whole",
+   "description": "Whole squid, cleaned to your requirement on request.",
+   "image": "squid.webp",
+   "imageWidth": 800,
+   "imageHeight": 600
+  },
+  {
+   "id": "anchovies",
+   "name": "Anchovies",
+   "local": "",
+   "category": "Small fish",
+   "image": "",
+   "cuts": "whole",
+   "description": "Small fish with a distinctive, savoury flavour.",
+   "source": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg15.pdf",
+   "imageWidth": 1000,
+   "imageHeight": 835
+  },
+  {
+   "id": "queenfish",
+   "name": "Queenfish",
+   "local": "",
+   "category": "Fish",
+   "image": "",
+   "cuts": "large",
+   "description": "Ask about available sizes and preparations.",
+   "source": "https://www.fao.org/4/cc0461en/online/sofia/2022/consumption-of-aquatic-foods.html"
+  },
+  {
+   "id": "mushka",
+   "name": "Croaker",
+   "local": "Mushka",
+   "category": "Fish",
+   "image": "",
+   "cuts": "whole",
+   "description": "Request whole cleaned fish or ask what cuts are available.",
+   "source": "https://www.fao.org/4/cc0461en/online/sofia/2022/consumption-of-aquatic-foods.html"
+  },
+  {
+   "id": "small-prawns",
+   "name": "Small Prawns",
+   "local": "",
+   "category": "Prawns",
+   "image": "",
+   "cuts": "prawns",
+   "description": "Bite-sized prawns for pulao and stir-fries.",
+   "source": "https://www.health.com/nutrition/calories-in-shrimp",
+   "imageWidth": 1000,
+   "imageHeight": 667
+  }
+ ]
+}
